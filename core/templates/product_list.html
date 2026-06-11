@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Online Product Display</title>
+</head>
+<body>
+    <h1>Available Products</h1>
+    <ul>
+        {% for product in products %}
+            <li>{{ product.name }} - ₱{{ product.price|floatformat:0 }}</li>
+        {% empty %}
+            <li>No products available right now.</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
